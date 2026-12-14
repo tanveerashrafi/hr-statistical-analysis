@@ -1,0 +1,9 @@
+No,Question,Test,Statistic,p_value,Effect_Size,Significant_at_0.05,Note,Survives_Bonferroni
+1,Salary differs by department,Kruskal-Wallis,298.963,0.0,eta-squared (H) = 0.311,Yes,"ANOVA agrees: F=55.9, p=0.0000",Yes
+2,Pay (salary index) differs between men and women,Welch t-test,0.459,0.6466,Cohen's d = 0.030,No,"Mean index: male 1.005, female 1.002",No
+3,Performance rating differs by department,Kruskal-Wallis,4.362,0.4985,eta-squared (H) = 0.000,No,,No
+4,Exit status is linked to department,Chi-square,9.224,0.1004,Cramer's V = 0.096,No,dof = 5,No
+5,Engagement differs between active and exited staff,Welch t-test,0.904,0.3669,Cohen's d = 0.076,No,"Mann-Whitney agrees: p=0.2001. Means: active 3.60, exited 3.55",No
+6,Training hours relate to performance,Spearman correlation,0.032,0.3459,rho = 0.032,No,n = 895,No
+7,Engagement relates to performance,Spearman correlation,-0.025,0.4581,rho = -0.025,No,n = 865,No
+8,Absence days relate to engagement,Spearman correlation,0.005,0.8731,rho = 0.005,No,n = 923,No
